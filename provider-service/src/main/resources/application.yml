@@ -8,7 +8,7 @@ spring:
     host: smtp.qq.com
     port: 465
     username: 591111450@qq.com
-    password: rzaotmbqqaakbeei
+    password: cehqkwowzikubdeh
     default-encoding: UTF-8
     properties:
       mail:
@@ -71,7 +71,7 @@ report:
     # ---------- 机构过滤（查询+截图共用） ----------
     # 逗号分隔的机构编码，这些机构在 SD2 查询结果和截图中都会被过滤掉（不参与展示、不参与合计）。
     # 留空或注释掉 = 不过滤。示例：exclude-org-codes: "1101901,1101911,1191201"
-    exclude-org-codes: "1101901,1101911,1191201"
+    exclude-org-codes: "1101901,1101911,1191201,1103001,1103002,1104001,1104002,1104004,1104006,1104008,1104012,1104013,1104901,1104911"
 
     # ---------- 日期来源开关（★2026-10-01 新增，main / secondary 各自独立配置）----------
     # 每个邮件分组都可以单独指定「查询用哪几天」，两种模式二选一：
