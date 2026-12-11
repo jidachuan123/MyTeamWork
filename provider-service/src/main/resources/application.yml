@@ -62,6 +62,10 @@ eureka:
 # ★ 以后加截图：在 main 或 secondary 的 screenshots 下复制一行改三个字段即可，无需改代码
 # ============================================================
 report:
+  monthly:
+    enabled: true
+    cron: "0 30 08 1 * ?"        # ← 注意：每月 11 号，不是 11 月 10 日
+    trigger-token: "123456"
   daily:
     cron: "0 20 08 * * ?"          # 定时发送时间（cron 表达式，每天上午 8:29）
     mail-from: "591111450@qq.com"  # 发件人（需与 spring.mail.username 一致）
